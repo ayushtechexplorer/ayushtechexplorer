@@ -54,10 +54,12 @@ I mainly work with Python and Django. I enjoy working on projects involving APIs
 |---|---|---|---|
 | **TopDownloads** | Multi-platform video & audio downloader | Django, DRF, yt-dlp, FFmpeg | [Live](https://topdownloads.me) |
 | **SkillGap** | Skill-gap analyzer with personalized learning-path recommendations (final-year project) | Django, PostgreSQL | — |
-| **Name It Education** | IT education website with courses and student resources | Django, SQLite | [Live](https://nameitedu.com) · [Repo](https://github.com/ayushtechexplorer/Name-it-education) |
+| **Name It Education website** | IT education institute website with courses and student resources | Django, SQLite | [Live](https://nameitedu.com) · [Repo](https://github.com/ayushtechexplorer/Name-it-education) |
 | **Bus Ticket Booking System** | Dynamic online bus ticket booking with seat allocation and admin panel | PHP, MySQL, Tailwind CSS | [Repo](https://github.com/ayushtechexplorer/Bus-ticket-booking-system) |
 | **Cab Booking System** | Online cab booking with passenger, driver, and admin panels | PHP, MySQL, Tailwind CSS | [Repo](https://github.com/ayushtechexplorer/Online_cab_booking_system) |
-| **Personal Portfolio** | Personal portfolio: skills, projects, education, and contact | Django | — |
+| **Nepal IT Job Finder** | All IT jobs and internships in Nepal in one place — collects from 13 sites hourly, filters non-IT jobs, sorts into categories | Django, DRF, SQLite, APScheduler | [Repo](https://github.com/ayushtechexplorer/nepal-it-job-aggregator) |
+
+
 
 > Repository links are shown only where the project is public on GitHub. TopDownloads and SkillGap are listed with their live status instead.
 
