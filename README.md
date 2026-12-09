@@ -23,7 +23,7 @@ I mainly work with Python and Django. I enjoy working on projects involving APIs
 
 - 🎓 **Education:** BCA, Butwal Kalika College, Tribhuvan University
 - 💻 **Working with:** Python, Django, Django REST Framework
-- 🌱 **Exploring:** JavaScript, Tailwind CSS, Docker, PostgreSQL
+- 🚀 **Technologies:** JavaScript, Tailwind CSS, Docker, PostgreSQL
 - 🔨 **Currently:** Building projects and improving my development skills
 
 ---
