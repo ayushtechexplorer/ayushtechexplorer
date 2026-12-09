@@ -1,5 +1,5 @@
 <div data-importer="image" align="center">
- <img width="800" src="https://raw.githubusercontent.com/ayushtechexplorer/ayushtechexplorer/main/a076dcf3-16bb-4766-9ec9-2e173904ebe2.gif" />
+ <img width="500" src="https://raw.githubusercontent.com/ayushtechexplorer/ayushtechexplorer/main/a076dcf3-16bb-4766-9ec9-2e173904ebe2.gif" />
 </div>
 <div align="center">
 
