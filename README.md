@@ -60,9 +60,6 @@ I mainly work with Python and Django. I enjoy working on projects involving APIs
 | **Nepal IT Job Finder** | All IT jobs and internships in Nepal in one place — collects from 13 sites hourly, filters non-IT jobs, sorts into categories | Django, DRF, SQLite, APScheduler | [Repo](https://github.com/ayushtechexplorer/nepal-it-job-aggregator) |
 
 
-
-> Repository links are shown only where the project is public on GitHub. TopDownloads and SkillGap are listed with their live status instead.
-
 ---
 
 ## Connect
