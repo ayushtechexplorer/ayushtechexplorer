@@ -53,7 +53,7 @@ I mainly work with Python and Django. I enjoy working on projects involving APIs
 | Project | Description | Stack | Links |
 |---|---|---|---|
 | **TopDownloads** | Multi-platform video & audio downloader | Django, DRF, yt-dlp, FFmpeg | [Live](https://topdownloads.me) |
-|| **SkillGap** | Skill-gap analyzer with personalized learning-path recommendations (final-year project) | Django, PostgreSQL | [Repo](https://github.com/ayushtechexplorer/Skill-gap-analyzer-) |
+| **SkillGap** | Skill-gap analyzer with personalized learning-path recommendations (final-year project) | Django, PostgreSQL | [Repo](https://github.com/ayushtechexplorer/Skill-gap-analyzer-) |
 | **Name It Education website** | IT education institute website with courses and student resources | Django, SQLite | [Live](https://nameitedu.com) · [Repo](https://github.com/ayushtechexplorer/Name-it-education) |
 | **Bus Ticket Booking System** | Dynamic online bus ticket booking with seat allocation and admin panel | PHP, MySQL, Tailwind CSS | [Repo](https://github.com/ayushtechexplorer/Bus-ticket-booking-system) |
 | **Cab Booking System** | Online cab booking with passenger, driver, and admin panels | PHP, MySQL, Tailwind CSS | [Repo](https://github.com/ayushtechexplorer/Online_cab_booking_system) |
