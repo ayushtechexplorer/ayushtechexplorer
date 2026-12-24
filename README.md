@@ -36,7 +36,7 @@ I mainly work with Python and Django. I enjoy working on projects involving APIs
 | **Backend** | <img src="https://skillicons.dev/icons?i=django&theme=dark" alt="Django" /> |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,tailwind&theme=dark" alt="HTML, CSS, Tailwind CSS" /> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=sqlite,mysql,postgres&theme=dark" alt="SQLite, MySQL, PostgreSQL" /> |
-| **Tools & Platforms** | <img src="https://skillicons.dev/icons?i=git,github,docker,vscode&theme=dark" alt="Git, GitHub, Docker, VS Code" /> |
+| **Tools & Platforms** | <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, Docker, VS Code" /> |
 
 ### Currently Exploring
 
