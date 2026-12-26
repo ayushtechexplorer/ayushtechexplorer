@@ -7,7 +7,6 @@
 
 <br>
 
-<a href="https://github.com/ayushtechexplorer"><img src="https://img.shields.io/badge/GitHub-ayushtechexplorer-181717?style=flat&logo=github&logoColor=white" alt="GitHub profile: ayushtechexplorer" /></a>
 <a href="https://www.linkedin.com/in/ayushkharel"><img src="https://img.shields.io/badge/LinkedIn-ayushkharel-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn profile: ayushkharel" /></a>
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ayushkharel301@gmail.com"><img src="https://img.shields.io/badge/Gmail-ayushkharel301@gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email: ayushkharel301@gmail.com" /></a>
 
